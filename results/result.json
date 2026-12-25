@@ -1,0 +1,17 @@
+{
+ "name": "uab_drcn",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.142,
+ "chance": 0.0336,
+ "first10_loss": 0.96848,
+ "last10_loss": 0.07948,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:00",
+ "notes": "DRCN (Ghifary et al. 2016): shared encoder, source classification + 0.5 x reconstruction of target images (deconvolution decoder from the 128-d bottleneck); source 26716 labelled, target 26716 unlabelled corrupted, test 6699; 3000 steps, source-only reference with the same budget; seed 777"
+}
